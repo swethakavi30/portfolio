@@ -172,7 +172,7 @@ function App() {
 
             <a
               className="nav-resume"
-              href="/Swetha M - Full Stack Developer Resume.pdf"
+              href="Swetha M - Full Stack Developer Resume.pdf"
               target="_blank"
               rel="noreferrer"
             >
@@ -873,7 +873,7 @@ function App() {
 
             <a
               className="btn primary"
-              href="/Swetha M - Full Stack Developer Resume.pdf"
+              href="Swetha M - Full Stack Developer Resume.pdf"
               target="_blank"
               rel="noreferrer"
             >
