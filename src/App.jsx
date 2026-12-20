@@ -13,7 +13,8 @@ import {
   Database,
   Layers3,
   MonitorSmartphone,
-  ExternalLink
+  ExternalLink,
+  Server
 } from "lucide-react";
 
 // ==============================
@@ -47,9 +48,9 @@ const skills = [
     icon: Code2
   },
   {
-    name: "Django",
+    name: "Node.js",
     level: "Backend",
-    icon: Layers3
+    icon: Server
   },
   {
     name: "MySQL / SQL",
@@ -303,15 +304,6 @@ function App() {
                   LinkedIn
                 </a>
 
-
-                <a
-                  href="https://www.naukri.com/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Naukri
-                </a>
-
               </div>
 
             </div>
@@ -453,7 +445,7 @@ function App() {
                 My technical skills include
                 HTML, CSS, JavaScript,
                 Bootstrap, Python, SQL/MySQL,
-                Django and React.js. I’m
+                Node.js and React.js. I’m
                 interested in building
                 responsive, secure and
                 user-friendly applications.
@@ -820,8 +812,7 @@ function App() {
 
 
                   <h3>
-                    Bachelor of Commerce
-                    (B.Com)
+                    B.Com(Corporate Secretaryship with Computer Applications)
                   </h3>
 
 
