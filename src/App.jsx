@@ -172,7 +172,7 @@ function App() {
 
             <a
               className="nav-resume"
-              href="/Swetha M Resume.pdf"
+              href="public/Swetha M Resume.pdf"
               target="_blank"
               rel="noreferrer"
             >
@@ -873,7 +873,7 @@ function App() {
 
             <a
               className="btn primary"
-              href="/Swetha M Resume.pdf"
+              href="public/Swetha M Resume.pdf"
               target="_blank"
               rel="noreferrer"
             >
