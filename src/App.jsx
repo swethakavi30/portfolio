@@ -1,3 +1,4 @@
+
 import React, { useState } from "react";
 import {
   ArrowUpRight,
@@ -47,7 +48,7 @@ const skills = [
     icon: Code2
   },
   {
-    name: "Django",
+    name: "Node.js",
     level: "Backend",
     icon: Layers3
   },
@@ -97,11 +98,9 @@ function App() {
 
   // Smooth scrolling
   const go = (id) => {
-    document
-      .getElementById(id)
-      ?.scrollIntoView({
-        behavior: "smooth"
-      });
+    document.getElementById(id)?.scrollIntoView({
+      behavior: "smooth"
+    });
 
     setOpen(false);
   };
@@ -158,10 +157,7 @@ function App() {
                 key={item}
                 onClick={() => go(item)}
               >
-                {item
-                  .charAt(0)
-                  .toUpperCase() +
-                  item.slice(1)}
+                {item.charAt(0).toUpperCase() + item.slice(1)}
               </button>
 
             ))}
@@ -171,7 +167,7 @@ function App() {
 
             <a
               className="nav-resume"
-              href="/Swetha M - Full Stack Developer Resume.pdf"
+              href="Swetha M Resume.pdf"
               target="_blank"
               rel="noreferrer"
             >
@@ -186,17 +182,11 @@ function App() {
 
           <button
             className="menu-btn"
-            onClick={() =>
-              setOpen(!open)
-            }
+            onClick={() => setOpen(!open)}
             aria-label="Toggle menu"
           >
 
-            {open ? (
-              <X />
-            ) : (
-              <Menu />
-            )}
+            {open ? <X /> : <Menu />}
 
           </button>
 
@@ -226,20 +216,15 @@ function App() {
 
 
               <h1>
-
                 Building clean, useful &{" "}
-
                 <span className="gradient-text">
                   database-driven
                 </span>{" "}
-
                 web experiences.
-
               </h1>
 
 
               <p className="hero-text">
-
                 I’m Swetha M, an MCA graduate
                 with practical full-stack
                 development experience through
@@ -248,7 +233,6 @@ function App() {
                 database-driven web applications
                 using frontend and backend
                 technologies.
-
               </p>
 
 
@@ -258,9 +242,7 @@ function App() {
 
                 <button
                   className="btn primary"
-                  onClick={() =>
-                    go("projects")
-                  }
+                  onClick={() => go("projects")}
                 >
                   View Project
                   <ArrowUpRight size={18} />
@@ -269,9 +251,7 @@ function App() {
 
                 <button
                   className="btn secondary"
-                  onClick={() =>
-                    go("contact")
-                  }
+                  onClick={() => go("contact")}
                 >
                   Contact Me
                   <Mail size={18} />
@@ -284,8 +264,10 @@ function App() {
 
               <div className="social-row">
 
+                {/* GitHub */}
+
                 <a
-                  href="https://github.com/"
+                  href="https://github.com/swethakavi30"
                   target="_blank"
                   rel="noreferrer"
                 >
@@ -293,6 +275,8 @@ function App() {
                   GitHub
                 </a>
 
+
+                {/* LinkedIn */}
 
                 <a
                   href="https://www.linkedin.com/"
@@ -304,14 +288,6 @@ function App() {
                 </a>
 
 
-                <a
-                  href="https://www.naukri.com/"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  Naukri
-                </a>
-
               </div>
 
             </div>
@@ -322,7 +298,6 @@ function App() {
             <div className="hero-card-wrap">
 
               <div className="glow"></div>
-
 
               <div className="profile-card">
 
@@ -353,9 +328,7 @@ function App() {
                 <div className="mini-stats">
 
                   <div>
-                    <strong>
-                      MCA
-                    </strong>
+                    <strong>MCA</strong>
 
                     <span>
                       2024–2026
@@ -364,9 +337,7 @@ function App() {
 
 
                   <div>
-                    <strong>
-                      8.88
-                    </strong>
+                    <strong>8.88</strong>
 
                     <span>
                       CGPA / 10
@@ -375,9 +346,7 @@ function App() {
 
 
                   <div>
-                    <strong>
-                      1
-                    </strong>
+                    <strong>1</strong>
 
                     <span>
                       Project
@@ -435,7 +404,6 @@ function App() {
             <div className="section-content">
 
               <p>
-
                 I’m an MCA graduate focused
                 on full-stack web development.
                 During my internship at
@@ -444,20 +412,17 @@ function App() {
                 a role-based Q&A platform
                 connecting users with domain
                 experts.
-
               </p>
 
 
               <p>
-
                 My technical skills include
                 HTML, CSS, JavaScript,
                 Bootstrap, Python, SQL/MySQL,
-                Django and React.js. I’m
+                Node.js and React.js. I’m
                 interested in building
                 responsive, secure and
                 user-friendly applications.
-
               </p>
 
             </div>
@@ -494,12 +459,10 @@ function App() {
 
 
               <p>
-
                 Technologies I use to
                 design interfaces, build
                 application logic and work
                 with databases.
-
               </p>
 
             </div>
@@ -520,9 +483,7 @@ function App() {
                   >
 
                     <div className="skill-icon">
-
                       <Icon size={21} />
-
                     </div>
 
 
@@ -558,25 +519,41 @@ function App() {
           id="projects"
           className="section project-section"
         >
+
           <div className="container">
 
             <div className="project-header">
+
               <div>
-                <p className="section-label">03 / PROJECT</p>
-                <h2>Featured Project</h2>
+
+                <p className="section-label">
+                  03 / PROJECT
+                </p>
+
+                <h2>
+                  Featured Project
+                </h2>
+
               </div>
 
-              <div className="project-index">01</div>
+              <div className="project-index">
+                01
+              </div>
+
             </div>
+
 
             <div className="project-container">
 
               <div className="project-intro">
+
                 <span className="project-category">
                   FULL STACK WEB APPLICATION
                 </span>
 
-                <h3>Ask Expert</h3>
+                <h3>
+                  Ask Expert
+                </h3>
 
                 <p className="project-short-title">
                   Integrated Knowledge &amp; Expert Support System
@@ -589,8 +566,12 @@ function App() {
                   management, personal chat and question history.
                 </p>
 
+
                 <div className="project-technologies">
-                  <p className="technology-title">Technologies</p>
+
+                  <p className="technology-title">
+                    Technologies
+                  </p>
 
                   <div className="technology-list">
                     <span>Python</span>
@@ -600,70 +581,130 @@ function App() {
                     <span>HTML5</span>
                     <span>CSS3</span>
                   </div>
+
                 </div>
+
               </div>
+
 
               <div className="project-details">
 
                 <div className="project-detail-block">
-                  <span className="detail-number">01</span>
+
+                  <span className="detail-number">
+                    01
+                  </span>
+
                   <div>
-                    <h4>Project Overview</h4>
+
+                    <h4>
+                      Project Overview
+                    </h4>
+
                     <p>
                       A platform where users can ask questions and discover
                       experts based on different categories.
                     </p>
+
                   </div>
+
                 </div>
 
+
                 <div className="project-detail-block">
-                  <span className="detail-number">02</span>
+
+                  <span className="detail-number">
+                    02
+                  </span>
+
                   <div>
-                    <h4>Role-Based Access</h4>
+
+                    <h4>
+                      Role-Based Access
+                    </h4>
+
                     <p>
                       Different user roles have controlled access to the
                       platform functionality.
                     </p>
+
                   </div>
+
                 </div>
 
+
                 <div className="project-detail-block">
-                  <span className="detail-number">03</span>
+
+                  <span className="detail-number">
+                    03
+                  </span>
+
                   <div>
-                    <h4>Expert Discovery</h4>
+
+                    <h4>
+                      Expert Discovery
+                    </h4>
+
                     <p>
                       Users can discover experts according to their required
                       category.
                     </p>
+
                   </div>
+
                 </div>
 
+
                 <div className="project-detail-block">
-                  <span className="detail-number">04</span>
+
+                  <span className="detail-number">
+                    04
+                  </span>
+
                   <div>
-                    <h4>Question History</h4>
+
+                    <h4>
+                      Question History
+                    </h4>
+
                     <p>
                       Users can view and manage their previous questions and
                       interactions.
                     </p>
+
                   </div>
+
                 </div>
 
+
                 <div className="project-detail-block">
-                  <span className="detail-number">05</span>
+
+                  <span className="detail-number">
+                    05
+                  </span>
+
                   <div>
-                    <h4>Personal Chat</h4>
+
+                    <h4>
+                      Personal Chat
+                    </h4>
+
                     <p>
                       Users can communicate directly with experts through
                       personal chat.
                     </p>
+
                   </div>
+
                 </div>
 
               </div>
+
             </div>
 
+
             <div className="project-bottom">
+
               <div>
                 <span>PROJECT TYPE</span>
                 <strong>Full Stack Web Application</strong>
@@ -678,10 +719,13 @@ function App() {
                 <span>PROJECT</span>
                 <strong>Ask Expert</strong>
               </div>
+
             </div>
 
           </div>
+
         </section>
+
 
         {/* =========================
             EXPERIENCE
@@ -733,15 +777,13 @@ function App() {
 
 
                 <p>
-
                   Worked on the Ask Expert
                   platform, implementing
-                  role-based access, Q&A
+                  role-based access, Q&amp;A
                   workflows, expert discovery,
                   personal chat, question
                   history and responsive
                   frontend components.
-
                 </p>
 
               </div>
@@ -776,8 +818,6 @@ function App() {
 
             <div className="education-list">
 
-              {/* MCA */}
-
               <div className="education-card">
 
                 <div>
@@ -808,8 +848,6 @@ function App() {
               </div>
 
 
-              {/* B.Com */}
-
               <div className="education-card">
 
                 <div>
@@ -820,8 +858,7 @@ function App() {
 
 
                   <h3>
-                    Bachelor of Commerce
-                    (B.Com)
+                    B.Com(Corporate Secretaryship with Computer Applications)
                   </h3>
 
 
@@ -870,11 +907,9 @@ function App() {
 
 
               <p>
-
                 Open my resume for education,
                 internship experience, project
                 details and skills.
-
               </p>
 
             </div>
@@ -882,7 +917,7 @@ function App() {
 
             <a
               className="btn primary"
-              href="/Swetha M - Full Stack Developer Resume.pdf"
+              href="Swetha M Resume.pdf"
               target="_blank"
               rel="noreferrer"
             >
@@ -923,12 +958,10 @@ function App() {
 
 
               <p className="contact-copy">
-
                 I’m open to Full Stack
                 Developer and related
                 software development
                 opportunities.
-
               </p>
 
             </div>
@@ -1025,19 +1058,25 @@ function App() {
 
           <div>
 
+            {/* GitHub */}
+
             <a
-              href="https://github.com/"
+              href="https://github.com/swethakavi30"
               target="_blank"
               rel="noreferrer"
+              aria-label="GitHub"
             >
               <Github />
             </a>
 
 
+            {/* LinkedIn */}
+
             <a
               href="https://www.linkedin.com/"
               target="_blank"
               rel="noreferrer"
+              aria-label="LinkedIn"
             >
               <Linkedin />
             </a>
